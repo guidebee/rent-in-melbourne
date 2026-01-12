@@ -1,0 +1,338 @@
+[
+  {
+    "id": "acc001",
+    "title": "Modern Shared Room in Carlton - Close to UniMelb",
+    "type": "shared",
+    "price": 180,
+    "location": {
+      "suburb": "Carlton",
+      "postcode": "3053",
+      "address": "123 Lygon Street, Carlton",
+      "latitude": -37.8023,
+      "longitude": 144.9665,
+      "distance_to_city": 2.5
+    },
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "description": "Spacious shared room in a modern apartment. Share with one other student. Walking distance to University of Melbourne Parkville campus.",
+    "amenities": ["wifi", "heating", "air_conditioning", "shared_kitchen", "laundry", "study_desk"],
+    "nearby_unis": ["unimelb", "rmit"],
+    "available": true,
+    "bills_included": true,
+    "min_stay": 6,
+    "images": [],
+    "contact": {
+      "name": "Sarah Chen",
+      "email": "sarah.chen@example.com",
+      "phone": "0412345678"
+    }
+  },
+  {
+    "id": "acc002",
+    "title": "Private Room in Clayton - Perfect for Monash Students",
+    "type": "private",
+    "price": 280,
+    "location": {
+      "suburb": "Clayton",
+      "postcode": "3168",
+      "address": "45 Clayton Road, Clayton",
+      "latitude": -37.9163,
+      "longitude": 145.1217,
+      "distance_to_city": 19
+    },
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "description": "Private room with ensuite bathroom. 5-minute walk to Monash Clayton campus. Quiet neighborhood perfect for studying.",
+    "amenities": ["wifi", "heating", "private_bathroom", "shared_kitchen", "parking", "study_desk", "garden"],
+    "nearby_unis": ["monash"],
+    "available": true,
+    "bills_included": false,
+    "min_stay": 6,
+    "images": [],
+    "contact": {
+      "name": "John Smith",
+      "email": "john.smith@example.com",
+      "phone": "0423456789"
+    }
+  },
+  {
+    "id": "acc003",
+    "title": "Studio Apartment in CBD - All Universities Accessible",
+    "type": "studio",
+    "price": 450,
+    "location": {
+      "suburb": "Melbourne",
+      "postcode": "3000",
+      "address": "789 Swanston Street, Melbourne",
+      "latitude": -37.8136,
+      "longitude": 144.9631,
+      "distance_to_city": 0.5
+    },
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "description": "Brand new studio apartment in the heart of Melbourne CBD. Easy tram access to all universities. Fully furnished with modern appliances.",
+    "amenities": ["wifi", "heating", "air_conditioning", "gym", "pool", "private_bathroom", "private_kitchen", "balcony", "concierge"],
+    "nearby_unis": ["unimelb", "rmit", "latrobe", "vu"],
+    "available": true,
+    "bills_included": false,
+    "min_stay": 12,
+    "images": [],
+    "contact": {
+      "name": "Melbourne Property Group",
+      "email": "rentals@melbproperty.com.au",
+      "phone": "0398765432"
+    }
+  },
+  {
+    "id": "acc004",
+    "title": "Shared Room in Footscray - Budget Friendly",
+    "type": "shared",
+    "price": 150,
+    "location": {
+      "suburb": "Footscray",
+      "postcode": "3011",
+      "address": "22 Barkly Street, Footscray",
+      "latitude": -37.7983,
+      "longitude": 144.8925,
+      "distance_to_city": 5.5
+    },
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "description": "Affordable shared accommodation close to Victoria University. Great transport links to CBD. Multicultural neighborhood with excellent food options.",
+    "amenities": ["wifi", "heating", "shared_kitchen", "laundry", "study_desk"],
+    "nearby_unis": ["vu"],
+    "available": true,
+    "bills_included": true,
+    "min_stay": 3,
+    "images": [],
+    "contact": {
+      "name": "Maria Rodriguez",
+      "email": "maria.r@example.com",
+      "phone": "0434567890"
+    }
+  },
+  {
+    "id": "acc005",
+    "title": "Private Room in Hawthorn - Near Swinburne",
+    "type": "private",
+    "price": 320,
+    "location": {
+      "suburb": "Hawthorn",
+      "postcode": "3122",
+      "address": "88 Glenferrie Road, Hawthorn",
+      "latitude": -37.8220,
+      "longitude": 145.0389,
+      "distance_to_city": 6.5
+    },
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "description": "Large private room in a beautiful Victorian house. Walking distance to Swinburne University. Shared with 2 other postgrad students.",
+    "amenities": ["wifi", "heating", "fireplace", "shared_kitchen", "garden", "parking", "study_desk", "dishwasher"],
+    "nearby_unis": ["swinburne"],
+    "available": true,
+    "bills_included": true,
+    "min_stay": 6,
+    "images": [],
+    "contact": {
+      "name": "David Lee",
+      "email": "david.lee@example.com",
+      "phone": "0445678901"
+    }
+  },
+  {
+    "id": "acc006",
+    "title": "Modern Apartment in Southbank - UniMelb Arts Precinct",
+    "type": "apartment",
+    "price": 550,
+    "location": {
+      "suburb": "Southbank",
+      "postcode": "3006",
+      "address": "15 Southbank Boulevard, Southbank",
+      "latitude": -37.8282,
+      "longitude": 144.9634,
+      "distance_to_city": 1.5
+    },
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "description": "Two-bedroom apartment perfect for sharing. Next to Southbank campus of UniMelb. River views and premium facilities.",
+    "amenities": ["wifi", "heating", "air_conditioning", "gym", "pool", "concierge", "dishwasher", "balcony", "parking"],
+    "nearby_unis": ["unimelb"],
+    "available": true,
+    "bills_included": false,
+    "min_stay": 12,
+    "images": [],
+    "contact": {
+      "name": "Southbank Rentals",
+      "email": "info@southbankrentals.com.au",
+      "phone": "0396543210"
+    }
+  },
+  {
+    "id": "acc007",
+    "title": "Cozy Private Room in Caulfield - Monash Campus",
+    "type": "private",
+    "price": 260,
+    "location": {
+      "suburb": "Caulfield East",
+      "postcode": "3145",
+      "address": "33 Dandenong Road, Caulfield East",
+      "latitude": -37.8773,
+      "longitude": 145.0453,
+      "distance_to_city": 10
+    },
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "description": "Comfortable private room near Monash Caulfield campus. Great public transport connections. Quiet residential area.",
+    "amenities": ["wifi", "heating", "shared_kitchen", "laundry", "study_desk", "parking"],
+    "nearby_unis": ["monash"],
+    "available": true,
+    "bills_included": true,
+    "min_stay": 6,
+    "images": [],
+    "contact": {
+      "name": "Rachel Wong",
+      "email": "rachel.wong@example.com",
+      "phone": "0456789012"
+    }
+  },
+  {
+    "id": "acc008",
+    "title": "Shared Room in Bundoora - La Trobe University",
+    "type": "shared",
+    "price": 170,
+    "location": {
+      "suburb": "Bundoora",
+      "postcode": "3083",
+      "address": "99 Plenty Road, Bundoora",
+      "latitude": -37.7167,
+      "longitude": 145.0500,
+      "distance_to_city": 16
+    },
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "description": "Share with one friendly international student. On-campus accommodation at La Trobe. Perfect for first-year students.",
+    "amenities": ["wifi", "heating", "shared_kitchen", "laundry", "study_desk", "common_room", "security"],
+    "nearby_unis": ["latrobe", "rmit"],
+    "available": true,
+    "bills_included": true,
+    "min_stay": 6,
+    "images": [],
+    "contact": {
+      "name": "La Trobe Accommodation",
+      "email": "accommodation@latrobe.edu.au",
+      "phone": "0394791234"
+    }
+  },
+  {
+    "id": "acc009",
+    "title": "Luxury Studio in North Melbourne - Close to All",
+    "type": "studio",
+    "price": 420,
+    "location": {
+      "suburb": "North Melbourne",
+      "postcode": "3051",
+      "address": "77 Arden Street, North Melbourne",
+      "latitude": -37.8000,
+      "longitude": 144.9480,
+      "distance_to_city": 2
+    },
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "description": "Recently renovated studio with modern finishes. Close to UniMelb, RMIT, and CBD. Excellent cafes and restaurants nearby.",
+    "amenities": ["wifi", "heating", "air_conditioning", "private_bathroom", "private_kitchen", "laundry", "balcony"],
+    "nearby_unis": ["unimelb", "rmit"],
+    "available": true,
+    "bills_included": false,
+    "min_stay": 6,
+    "images": [],
+    "contact": {
+      "name": "North Melbourne Property",
+      "email": "leasing@nmproperty.com.au",
+      "phone": "0393456789"
+    }
+  },
+  {
+    "id": "acc010",
+    "title": "Private Room in Burwood - Deakin University",
+    "type": "private",
+    "price": 240,
+    "location": {
+      "suburb": "Burwood",
+      "postcode": "3125",
+      "address": "55 Burwood Highway, Burwood",
+      "latitude": -37.8490,
+      "longitude": 145.1149,
+      "distance_to_city": 17
+    },
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "description": "Private room in a family home near Deakin Burwood campus. Includes home-cooked meals twice a week. Perfect for international students.",
+    "amenities": ["wifi", "heating", "shared_kitchen", "laundry", "garden", "parking", "study_desk", "meals_included"],
+    "nearby_unis": ["deakin"],
+    "available": true,
+    "bills_included": true,
+    "min_stay": 6,
+    "images": [],
+    "contact": {
+      "name": "The Patel Family",
+      "email": "patel.home@example.com",
+      "phone": "0467890123"
+    }
+  },
+  {
+    "id": "acc011",
+    "title": "Shared Apartment in Carlton North - Student Hub",
+    "type": "shared",
+    "price": 200,
+    "location": {
+      "suburb": "Carlton North",
+      "postcode": "3054",
+      "address": "12 Rathdowne Street, Carlton North",
+      "latitude": -37.7850,
+      "longitude": 144.9700,
+      "distance_to_city": 3.5
+    },
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "description": "Share a modern 3-bedroom apartment with 2 other UniMelb students. Great community vibe. Close to tram routes.",
+    "amenities": ["wifi", "heating", "air_conditioning", "shared_kitchen", "laundry", "study_desk", "balcony"],
+    "nearby_unis": ["unimelb", "rmit"],
+    "available": true,
+    "bills_included": false,
+    "min_stay": 6,
+    "images": [],
+    "contact": {
+      "name": "Student Share",
+      "email": "info@studentshare.com.au",
+      "phone": "0478901234"
+    }
+  },
+  {
+    "id": "acc012",
+    "title": "Private Room with Ensuite in Parkville - Premium",
+    "type": "private",
+    "price": 380,
+    "location": {
+      "suburb": "Parkville",
+      "postcode": "3052",
+      "address": "200 Leicester Street, Parkville",
+      "latitude": -37.7833,
+      "longitude": 144.9556,
+      "distance_to_city": 2.8
+    },
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "description": "Premium private room with ensuite in purpose-built student accommodation. 2-minute walk to UniMelb. All utilities included.",
+    "amenities": ["wifi", "heating", "air_conditioning", "private_bathroom", "shared_kitchen", "gym", "study_rooms", "common_areas", "security", "cleaning_service"],
+    "nearby_unis": ["unimelb"],
+    "available": true,
+    "bills_included": true,
+    "min_stay": 6,
+    "images": [],
+    "contact": {
+      "name": "UniLodge Parkville",
+      "email": "parkville@unilodge.com.au",
+      "phone": "0383456789"
+    }
+  }
+]
